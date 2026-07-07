@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "playerName": "Virat Kohli",
+    "country": "India",
+    "playerType": "Batsman",
+    "rating": 97,
+    "price": 1800000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Medium",
+    "image": "https://i.ibb.co.com/QFwN4NdC/images-1.webp"
+  },
+  {
+    "id": 2,
+    "playerName": "Babar Azam",
+    "country": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 95,
+    "price": 1650000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Off Break",
+    "image": "https://i.ibb.co.com/ds3ybWCq/images-2.webp"
+  },
+  {
+    "id": 3,
+    "playerName": "Ben Stokes",
+    "country": "England",
+    "playerType": "All-Rounder",
+    "rating": 93,
+    "price": 1750000,
+    "battingStyle": "Left-hand Bat",
+    "bowlingStyle": "Right-arm Fast Medium",
+    "image": "https://i.ibb.co.com/4R0RvXnr/image-d444796b-4969-44aa-bd0e-1b317fff8c91.jpg"
+  },
+  {
+    "id": 4,
+    "playerName": "Pat Cummins",
+    "country": "Australia",
+    "playerType": "Bowler",
+    "rating": 94,
+    "price": 1700000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Fast",
+    "image": "https://i.ibb.co.com/ynnJTB66/images-3.webp"
+  },
+  {
+    "id": 5,
+    "playerName": "Kane Williamson",
+    "country": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 92,
+    "price": 1600000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Off Break",
+    "image": "https://i.ibb.co.com/fGvXbM04/the-35-year-old-williamson-signs-off-as-new-zealands-second-highest-run-scorer-in-mens-t20is.webp"
+  },
+  {
+    "id": 6,
+    "playerName": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 96,
+    "price": 1725000,
+    "battingStyle": "Left-hand Bat",
+    "bowlingStyle": "Slow Left-arm Orthodox",
+    "image": "https://i.ibb.co.com/0ggc3FK/Shakib-Al-Hasan.avif"
+  },
+  {
+    "id": 7,
+    "playerName": "Jasprit Bumrah",
+    "country": "India",
+    "playerType": "Bowler",
+    "rating": 98,
+    "price": 1850000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Fast",
+    "image": "https://i.ibb.co.com/tw2kkStw/licensed-image.jpg"
+  },
+  {
+    "id": 8,
+    "playerName": "Jos Buttler",
+    "country": "England",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 91,
+    "price": 1550000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Medium",
+    "image": "https://i.ibb.co.com/B2nKyjg9/images-1.jpg"
+  },
+  {
+    "id": 9,
+    "playerName": "Rashid Khan",
+    "country": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 95,
+    "price": 1780000,
+    "battingStyle": "Right-hand Bat",
+    "bowlingStyle": "Right-arm Leg Break",
+    "image": "https://i.ibb.co.com/Kc3Ff7Kk/images-2.jpg"
+  },
+  {
+    "id": 10,
+    "playerName": "Quinton de Kock",
+    "country": "South Africa",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 90,
+    "price": 1500000,
+    "battingStyle": "Left-hand Bat",
+    "bowlingStyle": "None",
+    "image": "https://i.ibb.co.com/dJJj012h/de-kock-made-just-1-in-his-comeback-game.webp"
+  }
+]
